@@ -1,0 +1,4 @@
+[build]
+  base = "panel"
+  command = ""
+  publish = "."
